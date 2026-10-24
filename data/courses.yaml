@@ -1,7 +1,7 @@
 first_year:
   - title: "Reproducible Research"
     hp: "3 HP"
-    teacher: "Samuel Coulbourn Flores, Swedish University of Agricultural Sciences"
+    teacher: "Lars Rönnegård, Swedish University of Agricultural Sciences"
     summary: "Introduces reproducible bioinformatics practice, including containers, version management, pipelining, Unix, and good scientific computing habits."
     editions:
       - "In-person 28 May – 1 June 2018 at SciLifeLab, Solna"
