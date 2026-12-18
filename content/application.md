@@ -14,7 +14,7 @@ Most courses require a one-week at-home pre-assignment, one week in residence, a
 
 ### Eligibility
 
-You are eligible to apply if you began or will begin your PhD between January 2025 and July 2026, with some flexibility. The target group is PhD students in life science doing primarily computational research. Selection is based on scientific and technical aptitude. Your PI is required to pay tuition for three years, tuition was 20000kr/year from 2024 to 2026, the 2027 tuition level has not been set.
+You are eligible to apply if you began or will begin your PhD in 2026 or 2027. The target group is PhD students in life science doing primarily computational research. Selection is based on scientific and technical aptitude. Your PI is required to pay tuition for three years, tuition is 20000kr/year from 2024 through 2027.
 
 ### Why MedBioInfo remains attractive for PIs and students
 
